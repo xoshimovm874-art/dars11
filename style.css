@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, #3b173c 0%, transparent 55%),
+        linear-gradient(135deg, #100817, #1b0d20, #100817);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    max-width: 900px;
+    margin: auto;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.top-text {
+    color: #e9a8d0;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.intro {
+    text-align: center;
+    margin: auto 0;
+    max-width: 600px;
+    animation: appear 1.5s ease;
+}
+
+.small-heart {
+    color: #ff80bc;
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: heartbeat 2s infinite;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 52px);
+    font-weight: 400;
+    margin-bottom: 22px;
+    background: linear-gradient(90deg, #fff, #ff9ed0, #fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.intro p {
+    color: #cdb9cf;
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.main-btn {
+    border: 1px solid #e99ac5;
+    background: linear-gradient(135deg, #c34d91, #873d91);
+    color: white;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #d34e9a55;
+    transition: .35s;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 35px #ec65b9aa;
+}
+
+.main-btn span {
+    margin-left: 8px;
+}
+
+.letter-section {
+    width: 100%;
+    text-align: center;
+    margin: auto 0;
+    padding: 40px 0;
+    animation: appear 1s ease;
+}
+
+.envelope {
+    width: 220px;
+    height: 145px;
+    margin: 30px auto;
+    position: relative;
+    cursor: pointer;
+    perspective: 800px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #9b477d;
+    border-radius: 5px;
+}
+
+.letter-paper {
+    position: absolute;
+    width: 185px;
+    height: 120px;
+    background: #fff0f6;
+    color: #a44478;
+    top: 10px;
+    left: 17px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: transform 1s ease;
+    z-index: 1;
+}
+
+.letter-paper span {
+    font-size: 27px;
+}
+
+.letter-paper p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 24px;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #d46da7;
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+    transform-origin: top;
+    transition: transform .7s;
+    z-index: 4;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #b95591;
+    clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 58px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 27px;
+    z-index: 5;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.envelope.open .letter-paper {
+    transform: translateY(-105px);
+}
+
+.click-text {
+    color: #d7a9cb;
+    font-size: 13px;
+    margin: 35px 0;
+}
+
+.message {
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 25px;
+    background: #ffffff09;
+    border: 1px solid #e99ac533;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    animation: appear 1s ease;
+}
+
+.message h2 {
+    color: #ffacd6;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+#typingText {
+    color: #e6d4e5;
+    font-size: 14px;
+    line-height: 2.2;
+    min-height: 120px;
+    white-space: pre-line;
+}
+
+.message .main-btn {
+    margin-top: 25px;
+}
+
+.surprise-section {
+    text-align: center;
+    max-width: 600px;
+    margin: auto 0;
+    animation: appear 1.5s ease;
+}
+
+.surprise-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.surprise-message {
+    color: #e6cfe4;
+    line-height: 2.2;
+    font-size: 15px;
+    margin: 25px 0;
+}
+
+.final-heart {
+    font-size: 70px;
+    color: #ff85bd;
+    animation: heartbeat 1.5s infinite;
+}
+
+.final-text {
+    color: #ffb7dc;
+    margin: 20px 0 30px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+}
+
+footer {
+    margin-top: auto;
+    padding-top: 35px;
+    color: #92758f;
+    font-size: 10px;
+    letter-spacing: 3px;
+    display: flex;
+    gap: 15px;
+}
+
+footer span:nth-child(2) {
+    color: #fa8bbf;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+        radial-gradient(2px 2px at 70% 20%, #ffb6dc, transparent),
+        radial-gradient(2px 2px at 40% 80%, #fff, transparent),
+        radial-gradient(2px 2px at 90% 60%, #ffb6dc, transparent),
+        radial-gradient(2px 2px at 10% 90%, #fff, transparent);
+    background-size: 200px 200px;
+    opacity: .5;
+    animation: starsMove 20s linear infinite;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff8bc5;
+    pointer-events: none;
+    animation: floatUp 5s linear forwards;
+    z-index: 5;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    15% { opacity: .8; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes starsMove {
+    from { background-position: 0 0; }
+    to { background-position: 200px 200px; }
+}
+
+@media (max-width: 600px) {
+    .container { padding: 25px 18px; }
+    .top-text { font-size: 9px; letter-spacing: 3px; }
+    .intro p { font-size: 13px; }
+    .message { padding: 20px; }
+    footer { font-size: 9px; letter-spacing: 2px; }
+}
